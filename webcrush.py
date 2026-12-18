@@ -1,4 +1,5 @@
 """webcrush: minify every HTML, CSS and JS file in a folder with one command."""
+"""Developed abd Copyright 2026 by : Mohd Anwar Jamal Faiz"""
 
 from __future__ import annotations
 
