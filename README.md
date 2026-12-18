@@ -1,7 +1,7 @@
 # webcrush
 
 **Minify (and optionally obfuscate) every HTML, CSS and JavaScript file in a folder with one command.**
-**Developed and Copyright 2026 by : Mohd Anwar Jamal Faiz**
+*Developed and Copyright 2026 by : Mohd Anwar Jamal Faiz*
 
 ```
 python webcrush.py my-site
