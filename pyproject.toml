@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "webcrush"
+version = "0.1.0"
+description = "Minify (and optionally obfuscate) all HTML, CSS and JS in a folder"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+dependencies = ["minify-html", "rjsmin", "rcssmin"]
+
+[project.urls]
+Homepage = "https://github.com/<your-username>/webcrush"
+
+[project.scripts]
+webcrush = "webcrush:main"
+
+[tool.setuptools]
+py-modules = ["webcrush"]
